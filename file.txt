@@ -1,1 +1,2 @@
 <h1>Today is my first class of git</h1>
+<h2>As of now i was unable to connect with git </h2>
